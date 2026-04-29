@@ -1,3 +1,6 @@
 tourist hot spots
 new spot = "Salalah"
 get ticket for ("Salalah")
+displayValues = ticket prices one way
+else 
+displayValues = ticket prices two way
