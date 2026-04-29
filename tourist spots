@@ -1,3 +1,10 @@
 tourist hot spots
 new spot = "Salalah"
 get ticket for ("Salalah")
+displayValues = ticket prices one way
+else 
+displayValues = ticket prices two way
+check for discounts on ticket
+if disounts found print = "DISCOUNT ON TICKET FOUND"
+if else 
+print = "No Discount found, check later again"
